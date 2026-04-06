@@ -1,0 +1,61 @@
+.searchpagemain{
+    margin: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+.searchingaria{
+    margin-top: 50px;
+padding: 50px;
+    display: flex;
+    gap: 15px;
+
+}
+
+.searchingaria input{
+    padding: 10px;
+    width: 100%;
+    border-radius: 1rem;
+}
+
+
+.searchingaria button{
+    font-size: 20px;
+    font-weight: 600;
+    width: 7%;
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+}
+
+.product-searchgridparent{
+    margin-top: 50px;
+}
+
+.product-searchgridparent h2{
+    margin-left: 50px;
+}
+
+
+.product-searchgrid {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 350px;
+}
+
+.product-searchgridparent button{
+    margin-left: 50px;
+    padding: 15px;
+    font-size: large;
+    font-weight: 700;
+    background-color: black;
+    color: white;
+    margin-bottom: 100px;
+}

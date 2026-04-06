@@ -1,0 +1,133 @@
+/*----------------------------------------------------- Navbar wrapper------------------------------------------------- */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+    border-bottom: 1px solid #e5e7eb;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+/* Flex helper */
+.d-flex {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Columns */
+.col-lg-4 {
+    flex: 1;
+}
+
+/* Brand */
+.navbar h2 {
+    margin-top: 5px;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #111827;
+}
+
+/* Search container */
+.navbar .col-lg-4:nth-child(2) {
+    background: #ffffff;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+}
+
+/* Search input */
+.navbar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+
+
+/* Icons */
+.navbar svg {
+    color: #374151;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.navbar svg:hover {
+    color: #000000;
+}
+
+/* Right section */
+.navbar .col-lg-4:last-child {
+    justify-content: flex-end;
+}
+
+/* Button */
+.navbar button {
+    padding: 7px 18px;
+    background: transparent;
+    border: 1px solid #000;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.navbar button:hover {
+    background: #000;
+    color: #ffffff;
+}
+
+/* dropdown css of navbar */
+
+.dropdown {
+    position: absolute;
+    z-index: 999;
+    top: 40px;
+    left: 0;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 140px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    
+}
+
+.dropdown p {
+    padding: 10px;
+    margin: 0;
+    cursor: pointer;
+
+}
+
+.dropdown a{
+    text-decoration: none;
+    color: black;
+}
+.dropdown p:hover {
+    background-color: #f2f2f2;
+}
+
+
+
+
+/* --------------------------------------navbar mobile responsive----------------------------- */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .navbar input {
+    width: 80%;
+  }
+}

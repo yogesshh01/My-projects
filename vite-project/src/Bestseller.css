@@ -1,0 +1,92 @@
+.shop-page {
+    display: flex;
+    /* 🔥 Sidebar + Products side by side */
+    gap: 40px;
+    padding: 20px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+h5 {
+    margin-top: 50px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    padding: 20px;
+    background: #f8f8f8;
+    border-right: 1px solid #ddd;
+    overflow: hidden;
+}
+
+/* Product Section */
+.products-section {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    /* Remaining space le lega */
+}
+
+/* Grid */
+.product-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 350px;
+}
+
+/* ---------------------------------------------------------------------------------- */
+
+
+@media (max-width: 768px) {
+
+    /* Main Layout Column */
+    .shop-page {
+        flex-direction: column;
+    }
+
+    /* Sidebar full width */
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Topbar adjust */
+    .shop-topbar {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    /* Grid 1 column */
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Product Card */
+    .product-card {
+        text-align: center;
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Price slider adjust */
+    .price-values {
+        display: flex;
+        justify-content: space-between;
+    }
+}

@@ -1,0 +1,570 @@
+/* ---------------------------------------- Background Video----------------------------------------------------------------
+
+/* Main video container */
+.bodyContainer {
+    width: 100%;
+    height: 100vh;
+    /* Full screen hero */
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* Optional overlay (premium look) */
+.bodyContainer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    /* Dark overlay */
+}
+
+/* If you add text above video later */
+.bodyContainer>* {
+    position: relative;
+    z-index: 1;
+}
+
+
+.bgVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    /* content ke peeche */
+}
+
+
+
+
+
+/* ------------------------------text on background image ------------------------------------------------------------ */
+
+.uperhome {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+}
+
+.uperhome h1 {
+    font-size: 65px;
+    margin-left: 40px;
+}
+
+.uperhome p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.uperhome button {
+    bottom: 15px;
+    left: 30px;
+    padding: 8px 18px;
+    background: white;
+    color: black;
+    border: solid 1px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.uperhome button:hover {
+    background-color: black;
+    color: white;
+    border: solid 1px;
+}
+
+.uperhomepandbutton {
+    margin-left: 40px;
+    margin-top: 100px;
+}
+
+
+/* ----------------------------------------------------------------------------------------------- */
+
+
+.product-section {
+  width: 100%;
+  padding: 60px 5%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+/* Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Product Card */
+.product-card {
+  text-align: center;
+}
+
+.bestseller {
+  position: relative;
+  overflow: hidden;
+}
+
+.bestseller img {
+  width: 100%;
+  height: auto;
+  transition: 0.3s ease;
+}
+
+.bestseller img:hover {
+  transform: scale(1.05);
+}
+
+.bestseller span {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 0.5rem;
+}
+
+/* Button */
+.addToCartBtn {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.addToCartBtn:hover {
+  background-color: #444;
+}
+
+
+/* ---------------------------------------------------------------------------------------  */
+
+.offonproductsection {
+    margin-top: 100px;
+}
+
+.offonproductsection img {
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.offtextonimg h1 {
+    font-size: 80px;
+    margin-top: 100px;
+    margin-left: 40px;
+    font-weight: 500;
+    color: white;
+}
+
+.offonproductsection {
+    position: relative;
+    /* parent reference */
+    width: 100%;
+    overflow: hidden;
+
+}
+
+/* Text overlay */
+.offtextonimg {
+    position: absolute;
+    top: 20px;
+    /* image ke upar position */
+    left: 20px;
+    color: #ffffff;
+    line-height: 1.2;
+    z-index: 2;
+}
+
+/* Optional dark overlay for better readability */
+.offonproductsection::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 1;
+}
+
+
+.offtextonimg p {
+    margin-top: 100px;
+    margin-left: 40px;
+}
+
+.offtextonimg button {
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 7px 18px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.offtextonimg button:hover {
+    background: white;
+    color: black;
+}
+
+/* ------------------------------------------------------------------------------------*/
+
+.imgonimg1 img {
+    width: 70%;
+    height: 50vh;
+    overflow: hidden;
+    border-radius: 10rem;
+
+}
+
+.imgonimg1 {
+    position: absolute;
+    bottom: 50px;
+    /* image ke upar position */
+    right: 60px;
+    line-height: 1.2;
+    z-index: 2;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imgonimg1:hover {
+    transform: translateY(-6px);
+}
+
+
+/* --------------------------------------------------------------------------------------------------------------- */
+
+.btnonimg {
+    position: relative;
+    /* 🔥 parent reference */
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+/* image */
+.btnonimg img {
+    width: 100%;
+    display: block;
+    border-radius: 14px;
+}
+
+/* button on image */
+.cartbtnonimg {
+    position: absolute;
+    bottom: 15px;
+    right: 30px;
+    padding: 8px 18px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.cartbtnonimg {
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.btnonimg:hover .cartbtnonimg {
+    opacity: 1;
+    bottom: 25px;
+
+
+}
+
+/* ------------------------------------------------------------------------------------------------------*/
+
+
+.middlepartmain {
+  width: 100%;
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.collection-title {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.middlepartlite {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.limitedaddition {
+  position: relative;
+  overflow: hidden;
+}
+
+.limitedaddition img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: 0.4s ease;
+  border-radius: 1rem;
+}
+
+.limitedaddition:hover img {
+  transform: scale(1.05);
+}
+
+/* Button Overlay */
+.middlepartlitebtn {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.middlepartlitebtn:hover {
+  background-color: #444;
+}
+
+/* -------------------footer--------------------------------------------------------------------- */
+
+
+.footerdiv {
+    border: solid 1px;
+    margin-top: 100px;
+    width: 100%;
+    min-height: 650px;
+    background-color: black;
+    overflow: hidden;
+}
+
+.footerclass {
+   margin-left: 20px;
+}
+
+.footerdiv h2 {
+    color: white;
+    margin-top: 20px;
+    margin-left: 25px;
+}
+
+.footeremailsection {
+    display: block;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 50px;
+    border: solid 1px;
+    border-radius: 1rem;
+    padding: 20px;
+    width: 66%;
+    background-color: rgb(153, 153, 103);
+    font-family: Arial, sans-serif;
+}
+
+.footeremailsection h5 {
+    margin-top: 5px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.footeremailsection p {
+    font-size: 13px;
+}
+
+.footeremailsection label {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.footeremailsection input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 15px 0;
+    border-radius: 4px;
+    border: 1px solid black;
+    background-color:  rgb(153, 153, 103);
+    color: black;
+    outline: none;
+}
+
+.footeremailsection input[type="text"]:hover {
+    background-color: white;
+    color: black;
+}
+
+
+.footeremailsection input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #2563eb;
+    /* modern browsers */
+}
+
+.footeremailsection label:last-child {
+    font-size: 13px;
+    color: black;
+    cursor: pointer;
+}
+
+.footeremailsection button {
+    border: solid 1px;
+    border-radius: 0.5rem;
+    width: 30%;
+    background: transparent;
+    display: block;
+    margin-left: auto;
+}
+
+.footeremailsection button:hover {
+    background-color: black;
+    color: yellow;
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+/* ============================= */
+/* 📱 TABLET VIEW (≤ 992px) */
+/* ============================= */
+
+@media (max-width: 992px) {
+
+  /* Hero Section */
+  .uperhome h1 {
+    font-size: 40px;
+  }
+
+  .uperhome p {
+    font-size: 16px;
+  }
+
+  /* Best Sellers */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Shop By Collection */
+  .middlepartlite {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Offer Section */
+  .offtextonimg h1 {
+    font-size: 32px;
+  }
+
+  .imgonimg1 img {
+    width: 170px;
+    height: 210px;
+  }
+}
+
+
+
+/* ============================= */
+/* 📱 MOBILE VIEW (≤ 576px) */
+/* ============================= */
+
+@media (max-width: 576px) {
+
+  /* Hero Section */
+  .uperhome h1 {
+    font-size: 28px;
+  }
+
+  .uperhome p {
+    font-size: 14px;
+  }
+
+  .uperhome button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+
+  /* Best Sellers */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .bestseller img {
+    height: 200px;
+  }
+
+  /* Offer Section */
+  .offonproductsection img {
+    height: 300px;
+  }
+
+  .offtextonimg {
+    top: 20%;
+    left: 5%;
+  }
+
+  .offtextonimg h1 {
+    font-size: 22px;
+  }
+
+  .offtextonimg p {
+    font-size: 14px;
+  }
+
+  .imgonimg1 {
+    position: static;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .imgonimg1 img {
+    width: 150px;
+    height: 180px;
+  }
+
+  /* Shop By Collection */
+  .middlepartlite {
+    grid-template-columns: 1fr;
+  }
+
+  .limitedaddition img {
+    height: 250px;
+  }
+
+}
